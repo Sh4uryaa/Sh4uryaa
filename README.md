@@ -1,6 +1,6 @@
 # Shaurya Mishra
 
-First-year BTech CSE student at SRM University AP, building and learning.
+Second-year BTech CSE student at SRM University AP, building and learning.
 
 ## Tech Stack
 
