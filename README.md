@@ -14,6 +14,8 @@ Second-year BTech CSE student at SRM University AP, building and learning.
 
 ![CSS](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
 
+![JavaScript]( https://img.shields.io/badge/logo-javascript-blue?logo=javascript)
+
 ## Currently Learning
 
 - Data Structures and Algorithms in C++
