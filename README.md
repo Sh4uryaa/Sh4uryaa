@@ -1,6 +1,6 @@
 # Shaurya Mishra
 
-Second-year BTech CSE student at SRM University AP, building and learning.
+Second-year BTech CSE student at SRM University AP.
 
 ## Tech Stack
 
@@ -15,16 +15,6 @@ Second-year BTech CSE student at SRM University AP, building and learning.
 ![CSS](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-
-## Currently Learning
-
-- Data Structures and Algorithms in C++
-
-- Web Development
-
-- UI/UX Design
-
-- CS50's Introduction to Computer Science
 
 ## Certifications
 
